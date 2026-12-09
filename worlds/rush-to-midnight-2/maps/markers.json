@@ -17420,31 +17420,6 @@
             ],
             "radius": 22,
             "seed": 19528
-          },
-          {
-            "id": "s-mxgk5x7p-t65m",
-            "kind": "brush",
-            "presetId": "mountain",
-            "points": [
-              {
-                "x": 40.71,
-                "y": 46.27
-              },
-              {
-                "x": 41.36,
-                "y": 46.59
-              },
-              {
-                "x": 42.01,
-                "y": 46.92
-              },
-              {
-                "x": 42.45,
-                "y": 47.5
-              }
-            ],
-            "radius": 16,
-            "seed": 28643
           }
         ],
         "forest": [
@@ -20580,78 +20555,6 @@
             ],
             "radius": 22,
             "seed": 45811
-          },
-          {
-            "id": "s-mxgk59li-hs5q",
-            "kind": "brush",
-            "presetId": "palm",
-            "points": [
-              {
-                "x": 49.4,
-                "y": 82.26
-              }
-            ],
-            "radius": 22,
-            "seed": 70639
-          },
-          {
-            "id": "s-mxgk59v1-3l05",
-            "kind": "brush",
-            "presetId": "palm",
-            "points": [
-              {
-                "x": 49.19,
-                "y": 81.32
-              },
-              {
-                "x": 49.13,
-                "y": 80.3
-              }
-            ],
-            "radius": 22,
-            "seed": 23733
-          },
-          {
-            "id": "s-mxgk5b5a-41lj",
-            "kind": "brush",
-            "presetId": "palm",
-            "points": [
-              {
-                "x": 63.65,
-                "y": 77.11
-              },
-              {
-                "x": 64.65,
-                "y": 77.11
-              },
-              {
-                "x": 65.8,
-                "y": 77.23
-              }
-            ],
-            "radius": 22,
-            "seed": 14436
-          },
-          {
-            "id": "s-mxgk5co6-xx65",
-            "kind": "brush",
-            "presetId": "palm",
-            "points": [
-              {
-                "x": 80.88,
-                "y": 89.11
-              },
-              {
-                "x": 80.02,
-                "y": 88.61
-              },
-              {
-                "x": 79.08,
-                "y": 87.37
-              }
-            ],
-            "radius": 22,
-            "seed": 94632
           }
         ]
       },
