@@ -7,11 +7,10 @@ image: media/le-vieux-qui-donne-le-gousset-doubler-par-yanis-mxgmwkwm.jpg
 
 <span data-size="lg">Date de naissance :</span>
 
-<span data-size="lg">
-</span>
+## IGOR
 
-Née dans la grande ville de  il
+Née dans la ville de ...
 
-personnalité
+Il donne a [[Aaron]] Le [[Gousset de l'apocalypse]]
 
-de nature introverti et calme, il a toujours su faire preuve de sang froid face à des situations extrême malgré une faible estime de lui même, il sait faire preuve de grand compassion.
+## personnalité
