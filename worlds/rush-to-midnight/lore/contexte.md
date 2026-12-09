@@ -4,4 +4,6 @@ title: Contexte
 
 # le monde entier est en guerre
 
-cela fait bientôt 23 ans que le Malvorn est entré en guerre, dirigé par le dictateur Vaelor. Au départ pour reprendre les terres de Bael-vorn, Aethos et Norgath qu'il considère comme appartenant au Malvorn
+cela fait bientôt 23 ans que le Malvorn est entré en guerre, dirigé par le dictateur Vaelor. Au départ pour reprendre les terres de Bael-vorn, Aethos et Norgath qu'il considère comme appartenant au Malvorn. Le conflit tourna en Guerre mondiale, les autres pays du continent entrèrent en conflit avec le Malvorn pour défendre leurs alliés. D'autres pays des terres du sud prirent les armes pour soutenir le Malvorn.
+
+# après 22 ans de conflit
