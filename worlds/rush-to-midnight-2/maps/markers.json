@@ -23098,6 +23098,30 @@
           "y": 5.61,
           "color": "#fde68a",
           "fontSize": 18
+        },
+        {
+          "id": "lbl-mxgkf33h",
+          "text": "Thalassor",
+          "x": 42.1,
+          "y": 49.58,
+          "color": "#fde68a",
+          "fontSize": 18
+        },
+        {
+          "id": "lbl-mxgkgyt9",
+          "text": "kaelthar",
+          "x": 35,
+          "y": 53.01,
+          "color": "#fde68a",
+          "fontSize": 18
+        },
+        {
+          "id": "lbl-mxgkhb6m",
+          "text": "Kaelthar",
+          "x": 26.07,
+          "y": 50.81,
+          "color": "#fde68a",
+          "fontSize": 18
         }
       ]
     }
