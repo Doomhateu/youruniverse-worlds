@@ -15,3 +15,5 @@ relations:
 naissance du personnage principal
 
 **Lié à :** [[Aaron]]
+
+né dans la ville de Tormak ou il grandit jusqu'au moment du  [[Fimbulvetr]]
