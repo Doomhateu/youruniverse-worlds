@@ -1,5 +1,5 @@
 ---
-title: UNe meuf 56
+title: Une meuf
 ---
 
 # Nouvelle Fiche
