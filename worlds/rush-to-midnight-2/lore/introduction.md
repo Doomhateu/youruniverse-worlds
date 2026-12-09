@@ -12,4 +12,4 @@ Bael-vorn, Aethos et Norgath ont tous perdu plus de la moitié de leurs terres d
 
 # dans l'introduction
 
-Malvorn est au bord de la défaite, son économie est ruinée
+Malvorn est au bord de la défaite, son économie est ruinée et ses troupes sont épuisée après près de 23 ans de guerre. Vaelor se fait vieux et des rumeurs circulent sur de potentiels treoubles psychologiques grandement affectés par la guerre. C'est alors que pendant que le monde suit de près la défaite imminente de Vaelor, qu'il décida de faire ce que tout le monde craignait. Il déclencha toute ses armes
