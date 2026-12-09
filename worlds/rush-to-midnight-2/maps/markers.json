@@ -20577,7 +20577,7 @@
           "x": 75.59,
           "y": 37.02,
           "coordUnit": "percent",
-          "type": "landmark",
+          "type": "city",
           "color": "#f97316",
           "summary": "Capitale de Malvorn",
           "entity": "locations/vornika"
