@@ -1,8 +1,6 @@
 ---
 title: Vornika
 subtitle: Lieu cartographié
-tags:
-  - landmark
 ---
 
 # Vornika
