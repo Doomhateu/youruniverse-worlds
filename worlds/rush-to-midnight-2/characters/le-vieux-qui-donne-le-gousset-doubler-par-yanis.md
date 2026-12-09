@@ -2,14 +2,14 @@
 title: IGOR (doubler par yanis)
 ---
 
-# IGOR
+<span data-size="xl"><span data-size="lg">IGOR</span></span>
 
-# Date de naissance :Objet : [[Gousset de l'apocalypse]]
+<span data-size="lg">Date de naissance :</span>
 
-## Biographie
+Biographie
 
-# Née dans la grande ville de  il
+Née dans la grande ville de  il
 
-## personnalité
+personnalité
 
-# de nature introverti et calme, il a toujours su faire preuve de sang froid face à des situations extrême malgré une faible estime de lui même, il sait faire preuve de grand compassion.
+de nature introverti et calme, il a toujours su faire preuve de sang froid face à des situations extrême malgré une faible estime de lui même, il sait faire preuve de grand compassion.
