@@ -23170,6 +23170,46 @@
           "y": 35.83,
           "color": "#fde68a",
           "fontSize": 18
+        },
+        {
+          "id": "lbl-mxgkkh1a",
+          "text": "les iles de thalor",
+          "x": 60.96,
+          "y": 61.79,
+          "color": "#fde68a",
+          "fontSize": 18
+        },
+        {
+          "id": "lbl-mxgkkrad",
+          "text": "zoltar",
+          "x": 80.88,
+          "y": 78.66,
+          "color": "#fde68a",
+          "fontSize": 18
+        },
+        {
+          "id": "lbl-mxgknjr2",
+          "text": "Ghorak",
+          "x": 64.38,
+          "y": 88.96,
+          "color": "#fde68a",
+          "fontSize": 18
+        },
+        {
+          "id": "lbl-mxgkno8m",
+          "text": "Draxor",
+          "x": 43.99,
+          "y": 90.01,
+          "color": "#fde68a",
+          "fontSize": 18
+        },
+        {
+          "id": "lbl-mxgknvb1",
+          "text": "Nyxos",
+          "x": 8.3,
+          "y": 88.75,
+          "color": "#fde68a",
+          "fontSize": 18
         }
       ]
     }
