@@ -1,7 +1,5 @@
 ---
 title: Gousset de l'apocalypse
-tags:
-  - item
 ---
 
 # Gousset de l'apocalypse
