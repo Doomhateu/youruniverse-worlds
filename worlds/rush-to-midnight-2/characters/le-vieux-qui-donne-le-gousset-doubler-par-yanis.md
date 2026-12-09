@@ -1,8 +1,9 @@
 ---
 title: IGOR (doubler par yanis)
+image: media/le-vieux-qui-donne-le-gousset-doubler-par-yanis-mxgmwkwm.jpg
 ---
 
-<span data-size="xl"><span data-size="xl">IGOR</span></span>
+# Aaron
 
 <span data-size="lg">Date de naissance :</span>
 
