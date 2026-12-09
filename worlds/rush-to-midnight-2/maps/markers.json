@@ -23058,7 +23058,48 @@
           "kind": "river"
         }
       ],
-      "labels": []
+      "labels": [
+        {
+          "id": "lbl-mxgkbv9a",
+          "text": "Iskandor",
+          "x": 36.23,
+          "y": 36.15,
+          "color": "#fde68a",
+          "fontSize": 18
+        },
+        {
+          "id": "lbl-mxgkcdxh",
+          "text": "Nyxaria",
+          "x": 27.89,
+          "y": 23.16,
+          "color": "#fde68a",
+          "fontSize": 18
+        },
+        {
+          "id": "lbl-mxgkdil1",
+          "text": "Syrakiel",
+          "x": 12.13,
+          "y": 15.2,
+          "color": "#fde68a",
+          "fontSize": 18
+        },
+        {
+          "id": "lbl-mxgkdqsl",
+          "text": "Syrakiel",
+          "x": 25.72,
+          "y": 6.58,
+          "color": "#fde68a",
+          "fontSize": 18
+        },
+        {
+          "id": "lbl-mxgke746",
+          "text": "iskandor",
+          "x": 38.63,
+          "y": 5.61,
+          "color": "#fde68a",
+          "fontSize": 18
+        }
+      ]
     }
   ]
 }
