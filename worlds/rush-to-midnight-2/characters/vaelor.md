@@ -12,4 +12,6 @@ Maintenant au pouvoir du pays le plus puissant du monde, il commence son invasio
 
 peu avant Fimbulvert, les conseillers de Vaelor remarque un changement suite au nombreuses défaite qu'enchainais ses troupes.
 
-une paranoïa extrême envers ses généraux et ses conseiller, une perte de mémoire. Il fit meme executer un de ses conseiller qui lui sugg
+une paranoïa extrême envers ses généraux et ses conseiller, une perte de mémoire. Il fit meme exécuter un de ses conseiller qui lui suggérais de mettre fin à la guerre pour "haute trahison".
+
+alors au bord de la défaite avec l'encerclement des troupes ennemis autour de la capitale, il choisit de lancer toutes ses tête nucléaire sur l'ensemble des pays, en ciblant les points "vitaux" de ses derniers (centrales nucléaires, grandes villes). Les troupes ennemis encore en état, se re
