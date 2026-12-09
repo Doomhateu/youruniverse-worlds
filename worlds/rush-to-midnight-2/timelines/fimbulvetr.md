@@ -5,8 +5,6 @@ year: '-1'
 sortOrder: 2
 importance: cataclysm
 summary: le cataclysme qui entraina la fin du monde
-tags:
-  - Nouveau Chronologie
 ---
 
 # Fimbulvetr

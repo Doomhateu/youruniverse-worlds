@@ -1,7 +1,5 @@
 ---
 title: Grande Guerre
-tags:
-  - event
 ---
 
 # Grande Guerre
