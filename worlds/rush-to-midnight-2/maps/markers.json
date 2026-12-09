@@ -20570,16 +20570,6 @@
           "type": "city",
           "color": "#095c47",
           "entity": "Tormak"
-        },
-        {
-          "id": "vornika-mxgluvhq",
-          "title": "Vornika",
-          "x": 75.77,
-          "y": 38.38,
-          "coordUnit": "percent",
-          "type": "landmark",
-          "color": "#f97316",
-          "summary": "Capitale de Malvorn"
         }
       ],
       "zones": [
