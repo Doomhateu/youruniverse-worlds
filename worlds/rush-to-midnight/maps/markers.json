@@ -1,0 +1,34 @@
+{
+  "maps": [
+    {
+      "id": "carte-principale",
+      "name": "Carte de Rush to midnight",
+      "description": "Carte infinie — utilisez le Pinceau (Eau, Terrain, Montagnes, Arbres), tracez des zones ou importez une image.",
+      "backgroundColor": "#152575",
+      "terrainLayers": {
+        "water": [],
+        "soil": [],
+        "mountain": [],
+        "forest": []
+      },
+      "width": 1600,
+      "height": 900,
+      "markers": [
+        {
+          "id": "capitale-originelle",
+          "title": "Capitale Originelle",
+          "x": 50,
+          "y": 50,
+          "coordUnit": "percent",
+          "type": "citadel",
+          "color": "#f43f5e",
+          "summary": "Premier lieu de votre univers. Modifiable à tout moment.",
+          "entity": "locations/capitale-originelle"
+        }
+      ],
+      "zones": [],
+      "paths": [],
+      "labels": []
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Rush to midnight",
+  "description": "oe",
+  "genre": "Post apo",
+  "author": "Doomhateu",
+  "cover": "cover.svg",
+  "accentColor": "#f43f5e",
+  "featured": true,
+  "defaultEntry": "lore/genese-du-monde"
+}
