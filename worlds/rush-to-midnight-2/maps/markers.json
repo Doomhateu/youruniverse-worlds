@@ -20572,14 +20572,14 @@
           "entity": "Tormak"
         },
         {
-          "id": "vornika-mxgm8lba",
+          "id": "vornika-mxgluvhq",
           "title": "Vornika",
-          "x": 75.75,
-          "y": 37.33,
+          "x": 75.77,
+          "y": 38.38,
           "coordUnit": "percent",
-          "type": "city",
-          "color": "#e2a856",
-          "summary": "capitale de Malvorn"
+          "type": "landmark",
+          "color": "#f97316",
+          "summary": "Capitale de Malvorn"
         }
       ],
       "zones": [
