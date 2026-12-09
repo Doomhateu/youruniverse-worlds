@@ -20927,7 +20927,7 @@
           ],
           "color": "#9961d2",
           "fillOpacity": 0.22,
-          "strokeWidth": 2,
+          "strokeWidth": 4,
           "dashed": false
         },
         {
@@ -21454,8 +21454,8 @@
             }
           ],
           "color": "#ffffff",
-          "fillOpacity": 0.22,
-          "strokeWidth": 2,
+          "fillOpacity": 0.15,
+          "strokeWidth": 1,
           "dashed": false
         },
         {
