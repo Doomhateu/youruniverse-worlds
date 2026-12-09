@@ -2,7 +2,7 @@
 title: IGOR (doubler par yanis)
 ---
 
-<span data-size="xl"><span data-size="lg">IGOR</span></span>
+<span data-size="xl"><span data-size="xl">IGOR</span></span>
 
 <span data-size="lg">Date de naissance :</span>
 
