@@ -8,4 +8,4 @@ title: Introduction
 
 # après 22 ans de conflit
 
-# Bael-vorn, Aethos et Norgath ont tous perdu plus de la moitié de leurs terres depuis le début du conflit face au pays le plus puissant du monde, mais avec l'aide de leurs alliés. Ils parviennent à mettre à mal les forces Malvorniennes.
+# Bael-vorn, Aethos et Norgath ont tous perdu plus de la moitié de leurs terres depuis le début du conflit face au pays le plus puissant du monde, mais avec l'aide de leurs alliés. Ils parviennent à mettre à mal les forces Malvorniennes. plongeant le Malvorn dans une pauvreté extrême,
