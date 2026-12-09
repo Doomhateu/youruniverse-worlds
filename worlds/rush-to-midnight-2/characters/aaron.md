@@ -1,5 +1,5 @@
 ---
-title: Aaron 56
+title: Aaron
 aliases:
   - l'homme à la montre
 tags:
