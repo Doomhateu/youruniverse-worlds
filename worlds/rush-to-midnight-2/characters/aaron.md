@@ -1,5 +1,5 @@
 ---
-title: Aaron
+title: Aaron 56
 aliases:
   - l'homme à la montre
 tags:
@@ -13,7 +13,8 @@ relations:
 
 # Aaron
 
-**Date de naissance :** 0017-08-08  
+**Date de naissance :** 0017-08-08
+
 **Objet :** [[Gousset de l'apocalypse]]
 
 ## Biographie
