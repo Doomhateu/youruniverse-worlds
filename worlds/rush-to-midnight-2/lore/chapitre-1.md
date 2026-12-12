@@ -13,3 +13,5 @@ il part en se grattant les fesses
 on contrôle ensuite Aaron qui explore le bunker et inspecte ce qu'il y a aux alentours, lorsque il inspecte la grosse porte d'entrée du bunker il se dit à lui meme
 
 "j'aimerais voir à quoi le monde ressemble, est il aussi beau que les gens le disent ?... Sa doit surement être qu'un tas de ruine désormais"
+
+une fois que cette porte a été inspectée la sonnette qui annonce le tirage au sort sonne, Aaron à la chair de poule à chaque fois qu'il l'entend
