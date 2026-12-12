@@ -1,6 +1,7 @@
 ---
 title: Igor Kaelen
 date de naissance: 06/05/38 Avant l'apocalypse
+age: 75 ans
 ---
 
 # **Igor Kaelen**
