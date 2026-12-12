@@ -21106,7 +21106,8 @@
           "color": "#001942",
           "fillOpacity": 0.22,
           "strokeWidth": 2,
-          "dashed": false
+          "dashed": false,
+          "entity": "zones/thalassor"
         },
         {
           "id": "af90659b-cfd9-426e-9461-289ed3a69ecd",
