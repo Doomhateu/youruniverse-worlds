@@ -24,6 +24,8 @@ dans la tete de Aaron : "personne ne pousse de soupir de soulagement, personne n
 
 au milieu de la foule, la femme se met à crier et à pleurer, les gardes s'approchent pour la prendre mais comme d'habitude il y a de la resitance de la part de ses proches qui essayent tant bien que mal de repousser les gardes, son mari se prend un coup de crosse dans l'oeil apres avoir supplier les gardes.
 
-ils attrapent la femme qui se débat en pleurant et en suppliant les gardes, ils l'emmènent derrière une grande porte blindé, une fois la porte fermée on ne l'entend plus. Tout le monde sait ce qui se passe derrière ces portes mais personne n'en parle, alors que la foule se dispersent, Aaron se met a retourner à son dortoir et regarde du coin de l'oeil la famille de Lyra entrain de pleurer tandis que son mari tiens son oeil ensanglanté  
-  
+ils attrapent la femme qui se débat en pleurant et en suppliant les gardes, ils l'emmènent derrière une grande porte blindé, une fois la porte fermée on ne l'entend plus. Tout le monde sait ce qui se passe derrière ces portes mais personne n'en parle, alors que la foule se dispersent, Aaron se met a retourner à son dortoir et regarde du coin de l'oeil la famille de Lyra entrain de pleurer tandis que son mari tiens son oeil ensanglanté
+
 <span data-size="28px">***OH I HATE NIGGERS***</span>
+
+![images (6)](media/inline-mxkriz8a-3133.jpg)
