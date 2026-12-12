@@ -20591,6 +20591,17 @@
           "type": "landmark",
           "color": "#e2a856",
           "entity": "locations/veniciel"
+        },
+        {
+          "id": "inilhar-mxkrlvk4",
+          "title": "Inilhar",
+          "x": 59.31,
+          "y": 44.53,
+          "coordUnit": "percent",
+          "type": "city",
+          "color": "#e2a856",
+          "summary": "Ville de naissance de Thalia",
+          "entity": "locations/inilhar"
         }
       ],
       "zones": [

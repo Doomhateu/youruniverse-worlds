@@ -1,8 +1,9 @@
 ---
 title: Thalia
 image: media/une-meuf-mxkod9n1.png
+Age: 20 ans
 ---
 
-# Negro
+# Thalia
 
-israel is watching
+## Biographie
