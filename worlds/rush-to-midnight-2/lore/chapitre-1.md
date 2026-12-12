@@ -10,4 +10,4 @@ Après une introduction sur l'histoire de la grande guerre et du Fimbulvetr par 
 
 il part en se grattant les fesses
 
-on controle ensuite Aaron qui explore
+on contrôle ensuite Aaron qui explore le bunker
