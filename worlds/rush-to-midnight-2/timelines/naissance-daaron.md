@@ -5,7 +5,7 @@ summary: naissance du personnage principal
 relations:
   - target: Aaron
     label: Implique
-era: timelines/grande-guerre
+era: l'après guerre
 year: '20'
 importance: major
 ---

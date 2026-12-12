@@ -1,6 +1,8 @@
 ---
 title: Mort d'igor
 year: '38'
+era: l'après guerre
+importance: major
 ---
 
 # Mort d'igor

@@ -1,6 +1,8 @@
 ---
 title: Grande Guerre
 year: '-23'
+era: Grande guerre
+importance: cataclysm
 ---
 
 # Grande Guerre
