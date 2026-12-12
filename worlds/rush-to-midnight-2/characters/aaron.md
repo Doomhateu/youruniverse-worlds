@@ -17,8 +17,6 @@ relations:
 
 ## Biographie
 
-Née dans le bunker municipale de la ville de <span data-size="sm"><span data-size="xl"><span data-size="lg"><span data-size="sm"><span data-size="sm"><span data-size="xl"><span data-size="sm"><span data-size="sm"><span data-size="sm"><span data-size="sm"><span data-size="sm"><span data-size="lg"><span data-size="lg"><span data-size="lg"><span data-size="lg"><span data-size="lg"><span data-size="lg"><span data-size="lg"><span data-size="sm"><span data-size="sm"><span data-size="sm"><span data-size="sm"><span data-size="sm"><span data-size="xl"><span data-size="xl">Tormak </span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>20 ans après l'apocalypse, sa mère meurt en accouchant probablement du a de la mal nutrition
+Née dans le bunker municipale de la ville de<span data-size="30px">Tormak </span>20 ans après l'apocalypse, sa mère meurt en accouchant probablement du a de la mal nutrition
 
-## personnalité
-
-> z
+de nature introverti et calme, il a toujours su faire preuve de sang froid face à des situations extrême malgré une faible estime de lui même, il sait faire preuve de grand compassion.
