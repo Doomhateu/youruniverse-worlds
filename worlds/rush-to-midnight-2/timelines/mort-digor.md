@@ -1,5 +1,6 @@
 ---
 title: Mort d'igor
+year: '38'
 ---
 
 # Mort d'igor
