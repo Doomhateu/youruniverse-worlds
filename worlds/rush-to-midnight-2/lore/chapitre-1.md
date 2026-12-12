@@ -22,4 +22,6 @@ Il se rend alors dans la salle commune et essaye de trouver une place parmi la f
 
 dans la tete de Aaron : "personne ne pousse de soupir de soulagement, personne n'oserais quand la vie de un membre de notre communauté se voit sa vie voler pour faire perdurer celle de autres"
 
-au milieu de la foule, la femme se met à crier et à pleurer, les gardes s'approchent pour la prendre mais comme d'habitude il y a de la resitance de la part de ses proches qui essayent tant bien que mal de repousser les gardes, son mari se prend un coup de crosse dans l'oeil apres avoir supplier les gardes
+au milieu de la foule, la femme se met à crier et à pleurer, les gardes s'approchent pour la prendre mais comme d'habitude il y a de la resitance de la part de ses proches qui essayent tant bien que mal de repousser les gardes, son mari se prend un coup de crosse dans l'oeil apres avoir supplier les gardes.
+
+ils attrapent la femme qui se débat en pleurant et en suppliant les gardes, ils l'emmènent derrière une grande porte blindé, une fois la porte fermée
