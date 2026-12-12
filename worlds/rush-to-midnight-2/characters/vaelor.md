@@ -18,4 +18,4 @@ alors au bord de la défaite avec l'encerclement des troupes ennemis autour de l
 
 [[Fimbulvetr]]
 
-> "Si nous devons périr, emportons la plus grande menace de l'humanité avec nous" - Géneral Glusmorf
+> "Si nous devons périr, emportons la plus grande menace de l'humanité avec nous" - [[Géneral Glusmorf]]
