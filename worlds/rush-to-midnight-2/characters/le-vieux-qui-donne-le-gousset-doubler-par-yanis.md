@@ -1,5 +1,5 @@
 ---
-title: Igor
+title: Igor Kaelen
 faction: chasseurs de sanglier
 location: Bunker de canéjan
 era: '2'
