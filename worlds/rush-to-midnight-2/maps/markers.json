@@ -4,7 +4,7 @@
       "id": "nouveau-carte",
       "name": "Nouveau Carte",
       "description": "Importé depuis vvd.world (19 zones, 32 tracés, 2 marqueurs)",
-      "backgroundColor": "#09111d",
+      "backgroundColor": "#072655",
       "terrainLayers": {
         "water": [],
         "soil": [
