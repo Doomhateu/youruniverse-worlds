@@ -20601,7 +20601,8 @@
           "type": "city",
           "color": "#e2a856",
           "summary": "Ville de naissance de Thalia",
-          "entity": "locations/inilhar"
+          "entity": "locations/inilhar",
+          "zoneId": "6f762d33-ed91-4210-b0b7-2919d45b0aa2"
         }
       ],
       "zones": [
