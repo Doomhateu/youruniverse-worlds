@@ -8,11 +8,10 @@ relations:
     label: Objet
     type: reference
 Age: 17 ans
+date de naissance: 08/08/20 après l'apocalypse
 ---
 
 # Aaron
-
-**Date de naissance :** 08/08/+20
 
 **Objet :** [[Gousset de l'apocalypse]]
 
