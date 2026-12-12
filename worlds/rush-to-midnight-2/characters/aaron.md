@@ -9,6 +9,7 @@ relations:
     type: reference
 Age: 17 ans
 date de naissance: 08/08/20 après l'apocalypse
+emplacement d'habitation: locations/tormak
 ---
 
 # Aaron
@@ -17,9 +18,9 @@ date de naissance: 08/08/20 après l'apocalypse
 
 ## Biographie
 
-<span data-size="16px">Née dans le bunker </span>
+<span data-size="16px">Née dans le </span>bunker municipale de la ville de Tormak
 
-<span data-size="16px"> de la ville de </span>[[Tormak]] <span data-size="16px">20 ans après l'apocalypse, sa mère meurt en accouchant probablement du a de la mal nutrition</span>
+<span data-size="16px">20 ans après l'apocalypse, sa mère meurt en accouchant probablement du a de la mal nutrition ha</span>
 
 ## personnalité
 
