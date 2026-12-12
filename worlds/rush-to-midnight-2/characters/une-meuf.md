@@ -9,4 +9,4 @@ date de naissance: 08/08/17 après l'apocalypse
 
 ## Biographie
 
-Thalia est dans le bunker municipale de
+Thalia est une [[Les Nomades|nomade]] vivant a un 5à a
