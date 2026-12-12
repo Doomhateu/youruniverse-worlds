@@ -9,4 +9,4 @@ date de naissance: 08/08/17 après l'apocalypse
 
 ## Biographie
 
-Thalia est une [[Les Nomades|nomade]] vivant a un 5à a
+Thalia est une [[Les Nomades|nomade]] vivant a une 100aine de killomètre de la ville la plus proche ( [[Inilhar]] )
