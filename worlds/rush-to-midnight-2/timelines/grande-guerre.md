@@ -10,9 +10,9 @@ title: Grande Guerre
 
 Guerre opposant Malvorn et les autres pays du continent des Terres de Malvorn
 
-forces alliés : Bael Vorn, Aethos, Norgath , Thalassor, Kaelthar, Iskandor,  Nyxaria, Syrakiel, les iles de thalor
+forces ennemis de Malvorn : Bael Vorn, Aethos, Norgath , Thalassor, Kaelthar, Iskandor,  Nyxaria, Syrakiel, les iles de thalor
 
-forces ennemis : Draxor, Ghorak, Malvorn
+forces alliés de Malvorn : Draxor, Ghorak, Malvorn
 
 Neutre : Nyxos
 
