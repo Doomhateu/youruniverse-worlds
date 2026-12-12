@@ -1,7 +1,5 @@
 ---
 title: Igor
-image: media/le-vieux-qui-donne-le-gousset-doubler-par-yanis-mxgmwkwm.jpg
-status: mort miskine
 faction: chasseurs de sanglier
 location: Bunker de canéjan
 era: '2'
