@@ -16,4 +16,6 @@ on contrôle ensuite Aaron qui explore le bunker et inspecte ce qu'il y a aux al
 
 une fois que cette porte a été inspectée la sonnette qui annonce le tirage au sort sonne, Aaron à la chair de poule à chaque fois qu'il l'entend. Car depuis quelques semaines, même les personnes en dessous de 18 ans sont compris dans ce tirage au sort, cela pourrait à tout moment être Aaron.
 
-Il se rend alors dans la salle commune et essaye de trouver une place parmi la foule pour voir le tirage au sort
+Il se rend alors dans la salle commune et essaye de trouver une place parmi la foule pour voir le tirage au sort. comme d'habitude il y a une table avec un bocal rempli de millier de petit papiers plié. Une femme fait le tirage au sort. elle est entourée de gardes pour dissuader de la moindre résistance. Alors la femme pioche le papier et lit à voix haute alors que tout le monde retiens son souffle
+
+"
