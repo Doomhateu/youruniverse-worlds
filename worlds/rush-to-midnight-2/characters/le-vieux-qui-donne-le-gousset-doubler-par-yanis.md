@@ -1,13 +1,9 @@
 ---
 title: Igor Kaelen
-faction: chasseurs de sanglier
-location: Bunker de canéjan
-era: '2'
+date de naissance: 06/05/38 Avant l'apocalypse
 ---
 
 # **Igor Kaelen**
-
-Date de naissance : 06/05/-38
 
 ## Biographie
 
