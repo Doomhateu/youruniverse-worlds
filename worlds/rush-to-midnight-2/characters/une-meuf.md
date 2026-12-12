@@ -11,3 +11,7 @@ emplacement d'habitation: locations/inilhar
 ## Biographie
 
 Thalia est une [[Les Nomades|nomade]] vivant a une 100aine de kilometre de la ville la plus proche ( [[Inilhar]] ) elle et les habitant de sont village sont partis a recommencer a s'installer la bas mais sans réel sécurité les grande sont plus tôt dangereuse mais trop loin il n'y a plus personne donc dangereux dans un certain sens aussi
+
+## personnalité
+
+<span data-size="16px">de nature chaleureuse et entreprenante, elle a cette facheuse habitude de trainer dans les mauvais plan mais s'en</span>

@@ -18,7 +18,7 @@ emplacement d'habitation: locations/tormak
 
 ## Biographie
 
-<span data-size="16px">Née dans le </span>bunker municipale de la ville de Tormak
+<span data-size="16px">Née dans le </span>[[bunker municipale de la ville de Tormak]]
 
 <span data-size="16px">20 ans après l'apocalypse, sa mère meurt en accouchant probablement du a de la mal nutrition ha</span>
 
