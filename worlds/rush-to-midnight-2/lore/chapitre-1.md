@@ -18,4 +18,6 @@ une fois que cette porte a été inspectée la sonnette qui annonce le tirage au
 
 Il se rend alors dans la salle commune et essaye de trouver une place parmi la foule pour voir le tirage au sort. comme d'habitude il y a une table avec un bocal rempli de millier de petit papiers plié. Une femme fait le tirage au sort. elle est entourée de gardes pour dissuader de la moindre résistance. Alors la femme pioche le papier et lit à voix haute alors que tout le monde retiens son souffle
 
-"
+"Madame Lyra Vorn"
+
+dans la tete de Aaron : "personne ne pousse de soupir de soulagement, personne n'oserais quand la vie
