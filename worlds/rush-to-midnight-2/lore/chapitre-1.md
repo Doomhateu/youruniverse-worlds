@@ -4,14 +4,14 @@ title: Chapitre 1
 
 # Chapitre 1
 
-Après une introduction sur l'histoire de la grande guerre et du Fimbulvetr par Igor, le jeu s'ouvre sur Aaron et Igor assis l'un à coté de l'autre dans un couloir du bunker. alors que les gardes continuent de patrouiller dans le bunker, Igor lui dit que il y a certains details dont il aimerait lui faire part plus tard. et il se lève pour aller au toilettes et regarde Aaron
+Après une introduction sur l'histoire de la grande guerre et du Fimbulvetr par Igor, le jeu s'ouvre sur Aaron et Igor assis l'un à coté de l'autre dans un couloir du bunker. alors que les gardes continuent de patrouiller dans le bunker, Igor lui dit que il y a certains détails dont il aimerait lui faire part plus tard. et il se lève pour aller au toilettes et regarde Aaron
 
 "J'ai envie de chier, on se rejoint tout à l'heure dans la queue pour la bouffe"
 
 il part en se grattant les fesses
 
-on contrôle ensuite Aaron qui explore le bunker et inspecte ce qu'il y a aux alentours, lorsque il inspecte la grosse porte d'entrée du bunker il se dit à lui meme
+on contrôle ensuite Aaron qui explore le bunker et inspecte ce qu'il y a aux alentours, lorsque il inspecte la grosse porte d'entrée du bunker il se dit à lui même
 
 "j'aimerais voir à quoi le monde ressemble, est il aussi beau que les gens le disent ?... Sa doit surement être qu'un tas de ruine désormais"
 
-une fois que cette porte a été inspectée la sonnette qui annonce le tirage au sort sonne, Aaron à la chair de poule à chaque fois qu'il l'entend
+une fois que cette porte a été inspectée la sonnette qui annonce le tirage au sort sonne, Aaron à la chair de poule à chaque fois qu'il l'entend. Car depuis quelques semaines, même les personnes en dessous de 18 ans sont compris dans ce tirage au sort
