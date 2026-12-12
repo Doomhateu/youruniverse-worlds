@@ -21478,7 +21478,8 @@
           "color": "#ffffff",
           "fillOpacity": 0.15,
           "strokeWidth": 1,
-          "dashed": false
+          "dashed": false,
+          "entity": "zones/malvorn"
         },
         {
           "id": "86951138-df0d-4050-825d-80a0f388b3be",
