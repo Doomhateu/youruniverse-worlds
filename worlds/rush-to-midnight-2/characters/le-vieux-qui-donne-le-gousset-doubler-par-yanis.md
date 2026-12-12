@@ -10,6 +10,8 @@ year: '75'
 
 # IGOR
 
+Date de naissance : 06/05/-38
+
 ## Biographie
 
 née dans la ville de ...
