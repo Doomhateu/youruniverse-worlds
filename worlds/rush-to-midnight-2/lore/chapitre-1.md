@@ -14,4 +14,6 @@ on contrôle ensuite Aaron qui explore le bunker et inspecte ce qu'il y a aux al
 
 "j'aimerais voir à quoi le monde ressemble, est il aussi beau que les gens le disent ?... Sa doit surement être qu'un tas de ruine désormais"
 
-une fois que cette porte a été inspectée la sonnette qui annonce le tirage au sort sonne, Aaron à la chair de poule à chaque fois qu'il l'entend. Car depuis quelques semaines, même les personnes en dessous de 18 ans sont compris dans ce tirage au sort
+une fois que cette porte a été inspectée la sonnette qui annonce le tirage au sort sonne, Aaron à la chair de poule à chaque fois qu'il l'entend. Car depuis quelques semaines, même les personnes en dessous de 18 ans sont compris dans ce tirage au sort, cela pourrait à tout moment être Aaron.
+
+Il se rend alors dans la salle commune et essaye de trouver une place parmi la foule pour voir le tirage au sort
