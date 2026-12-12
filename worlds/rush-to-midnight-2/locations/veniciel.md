@@ -1,11 +1,11 @@
 ---
-title: Veniciel
+title: Thorsby
 subtitle: Lieu cartographié
 tags:
   - landmark
 ---
 
-# Veniciel
+# Thorsby
 
 Repère placé sur **Nouveau Carte**.
 
