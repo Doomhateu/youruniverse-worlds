@@ -14,4 +14,4 @@ Thalia est une [[Les Nomades|nomade]] vivant a une 100aine de kilometre de la vi
 
 ## personnalité
 
-<span data-size="16px">de nature chaleureuse et entreprenante, elle a cette facheuse habitude de trainer dans les mauvais plan mais s'en</span>
+<span data-size="16px">de nature chaleureuse et entreprenante, elle a cette facheuse habitude de trainer dans les mauvais plan mais s'en sort toujours part miracle</span>

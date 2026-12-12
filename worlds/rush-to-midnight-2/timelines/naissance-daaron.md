@@ -1,13 +1,13 @@
 ---
 title: Naissance d'Aaron
-era: Grande Guerre
-year: '-17'
 sortOrder: 1
-importance: major
 summary: naissance du personnage principal
 relations:
   - target: Aaron
     label: Implique
+era: timelines/grande-guerre
+year: '-17'
+importance: major
 ---
 
 # Naissance d'Aaron
