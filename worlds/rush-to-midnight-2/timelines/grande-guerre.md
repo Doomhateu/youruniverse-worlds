@@ -1,5 +1,6 @@
 ---
 title: Grande Guerre
+year: '-23'
 ---
 
 # Grande Guerre
