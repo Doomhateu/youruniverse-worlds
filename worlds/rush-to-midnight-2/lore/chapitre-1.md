@@ -6,4 +6,6 @@ title: Chapitre 1
 
 Après une introduction sur l'histoire de la grande guerre et du Fimbulvetr par Igor, le jeu s'ouvre sur Aaron et Igor assis l'un à coté de l'autre dans un couloir du bunker. alors que les gardes continuent de patrouiller dans le bunker, Igor lui dit que il y a certains details dont il aimerait lui faire part plus tard. et il se lève pour aller au toilettes et regarde Aaron
 
-J'ai envie de chier, on se rejoint tout à l'heure da
+> J'ai envie de chier, on se rejoint tout à l'heure dans la queue pour la bouffe
+
+> dgfs
