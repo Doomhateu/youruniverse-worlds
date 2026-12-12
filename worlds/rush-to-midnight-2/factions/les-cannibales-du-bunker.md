@@ -2,6 +2,6 @@
 title: Les Cannibales du Bunker
 ---
 
-# Les Cannibales du Bunker
+# Les Cannibales du Bunker de [[Tormak]]
 
-Décrivez cet élément ici. Utilisez `[[Nom d'une autre fiche]]` pour créer des liens interactifs.
+Les canibales du bunker de sont des r
