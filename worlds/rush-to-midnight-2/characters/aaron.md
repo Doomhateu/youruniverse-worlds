@@ -2,7 +2,7 @@
 title: Aaron
 aliases:
   - l'homme à la montre
-image: media/aaron.webp
+image: media/aaron-mxkno3ei.png
 relations:
   - target: Gousset de l'apocalypse
     label: Objet
