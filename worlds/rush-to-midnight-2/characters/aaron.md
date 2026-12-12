@@ -11,13 +11,13 @@ relations:
 
 # Aaron
 
-**Date de naissance :** +20-08-08
+**Date de naissance :** 08/08/+20
 
 **Objet :** [[Gousset de l'apocalypse]]
 
 ## Biographie
 
-Née dans la grande ville de [[Tormak]], il grandit avec sa mère suite au décès de son père dans la [[Grande Guerre]]. Alors qu'il était en cours, [[Le Fimbulvetr]], une catastrophe ou toutes les armes nucléaire de tout les pays ont été déclenché. Il s'enfuit alors dans le bunker publique de sa ville avec d'autres habitants.
+Née dans le bunker municipale de la ville de Tormak 20 ans après l'apocalypse,
 
 ## personnalité
 
