@@ -17,7 +17,7 @@ relations:
 
 ## Biographie
 
-Née dans le bunker municipale de la ville de Tormak 20 ans après l'apocalypse,
+Née dans le bunker municipale de la ville de Tormak 20 ans après l'apocalypse, sa mère meurt en accouchant probablement du a de la mal nutrition
 
 ## personnalité
 
