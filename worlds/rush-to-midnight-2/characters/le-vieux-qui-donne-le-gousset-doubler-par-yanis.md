@@ -5,7 +5,6 @@ status: mort miskine
 faction: chasseurs de sanglier
 location: Bunker de canéjan
 era: '2'
-year: '-38'
 ---
 
 # IGOR
