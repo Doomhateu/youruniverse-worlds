@@ -40,4 +40,10 @@ Aaron et l'enfant s'assoit sur le lit d'Aaron et l'enfant lui demande :
 
 Aaron hoche la tête
 
-"tout ce qu
+"tout ce que je sais c'est que la terre n'est toujours pas vivable, en revanche ils veulent pas nous donner plus d'informations"
+
+l'enfant souris de manière innocente à Aaron ;
+
+"Quand je serais plus grand j'irais dehors moi aussi, les gens ici sont nuls. T'aimerais retourner dehors toi aussi?"
+
+Aaron à deux choix de réponses :
