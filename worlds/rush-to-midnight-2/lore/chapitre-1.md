@@ -28,4 +28,6 @@ ils attrapent la femme qui se débat en pleurant et en suppliant les gardes, ils
 
 Aaron se rend dans son dortoir, sur le chemin il croise deux technicien qui répare le système de ventilation. Une fois qu'il arrive dans son dortoir composé d'une vingtaine de lit superposé. il aura le choix entre s'assoir dans son lit ou regarder les gens qui dorment même si c'est la journée. Si il regarde les gens dormir il se dira à lui meme
 
-"
+"de plus en plus de personnes dorment absolument tout le temps et sortent de leurs lit uniquement quand c'est nécessaires... Ils essayent de fuir la réalité. Je les comprends"
+
+si il s'assoit dans son lit, un petit garçon s'approche de lui et lui demande si il veut bien faire _n combat d'épée avec lui en lui tendant une vieille épée en plastique. Aaron à le choix d'accepter ou de refuser. Si il refuse l'enfant
