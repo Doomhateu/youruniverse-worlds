@@ -30,4 +30,10 @@ Aaron se rend dans son dortoir, sur le chemin il croise deux technicien qui rép
 
 "de plus en plus de personnes dorment absolument tout le temps et sortent de leurs lit uniquement quand c'est nécessaires... Ils essayent de fuir la réalité. Je les comprends"
 
-si il s'assoit dans son lit, un petit garçon s'approche de lui et lui demande si il veut bien faire _n combat d'épée avec lui en lui tendant une vieille épée en plastique. Aaron à le choix d'accepter ou de refuser. Si il refuse l'enfant
+si il s'assoit dans son lit, un petit garçon s'approche de lui et lui demande si il veut bien faire _n combat d'épée avec lui en lui tendant une vieille épée en plastique. Aaron à le choix d'accepter ou de refuser. Si il refuse l'enfant part d'un air triste et Aaron s'endort jusqu'à la prochaine scène.
+
+Si il accepte, ils font un combat d'épée et Aaron peut choisir de laisser l'enfant gagner ou de le battre en lui tapant la tête. dans les deux cas l'enfant est content et s'en suit une conversation.
+
+Aaron et l'enfant s'assoit sur le lit d'Aaron et l'enfant lui demande :
+
+"Tu pense que c'est comment dehors ?
