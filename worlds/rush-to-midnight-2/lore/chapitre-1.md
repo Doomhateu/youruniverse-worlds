@@ -80,4 +80,8 @@ pendant que Igor mange tout en faisant de gros bruits de bouches il lui dit
 
 Aaron s'arrête de manger et le regarde sans un mot, Igor continue en posant son bol sur le sol et en prenant un air sérieux. Plus sérieux que jamais
 
-"on n'a jamais eu de nouvelles de ceux qui sont partis dehors. Mais ici on ne fait que retarder l'inévitable. Une fin atroce et sanglante.
+"on n'a jamais eu de nouvelles de ceux qui sont partis dehors. Mais ici on ne fait que retarder l'inévitable. Une fin atroce et sanglante. J'ai une vieille amie qui travaille dans le centre de contrôle, l'endroit ou ils repères toutes les failles système du bunker. Mais elle à aussi accès à l'ouverture des portes. Elle est d'accord pour nous aider mais uniquement si on accepte de revenir la chercher plus tard. Alors qu'est-ce que t'en pense ?"
+
+Aaron à deux choix de réponses :
+
+éviddement que je suis partant
