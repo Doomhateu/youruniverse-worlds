@@ -64,4 +64,10 @@ il rejoins Igor qui comme à son habitude, se gratte. Quand Aaron s'approche de 
 
 Aaron à deux choix de dialogue :
 
-c'est surement qu'une rumeur, si c'est le cas y'aura forcément une rebellion ; c'est pas impossible... on est tous maigre et donc la personne tiré au sort à moins de viande et de gras sur elle
+c'est surement qu'une rumeur, si c'est le cas y'aura forcément une rebellion ; c'est pas impossible... on est tous maigre et donc la personne tiré au sort à moins de viande et de gras sur elle.
+
+Igor et Aaron commencent à faire la queue, et Igor lui dit en se raclant la gorge
+
+"jprefere crever dehors que de me faire bouffer jte le dit gamin"
+
+une fois la nourriture obtenue, Igor emmène Aaron
