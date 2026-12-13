@@ -36,4 +36,8 @@ Si il accepte, ils font un combat d'épée et Aaron peut choisir de laisser l'en
 
 Aaron et l'enfant s'assoit sur le lit d'Aaron et l'enfant lui demande :
 
-"Tu pense que c'est comment dehors ?
+"Tu pense que c'est comment dehors ? Maman m'a dis que ils y ont envoyé quelqu'un avant ma naissance mais que il est jamais revenu"
+
+Aaron hoche la tête
+
+"tout ce qu
