@@ -70,4 +70,10 @@ Igor et Aaron commencent à faire la queue, et Igor lui dit en se raclant la gor
 
 "jprefere crever dehors que de me faire bouffer jte le dit gamin"
 
-une fois la nourriture obtenue, Igor emmène Aaron
+une fois la nourriture obtenue, Igor emmène Aaron dans un coin isolé du bunker ou ils mangent ensemble de temps en temps. Aaron regarde son bol.
+
+<u>le bol est rempli d'un liquide beige avec quelques morceaux de viandes à l'intérieur, mais plus le temps passe plus les morceaux de viandes dans les bols deviennent plus fins.</u>
+
+pendant que Igor mange tout en faisant de gros bruits de bouches il lui dit
+
+"tu veux te barrer d'ici ?
