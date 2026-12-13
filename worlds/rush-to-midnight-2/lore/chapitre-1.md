@@ -84,4 +84,7 @@ Aaron s'arrête de manger et le regarde sans un mot, Igor continue en posant son
 
 Aaron à deux choix de réponses :
 
-éviddement que je suis partant
+tu as raison, sa sert à rien de rester ici ; Et si c'etait toujours pas vivable dehors ?
+
+1. Igor reprend son bol et le finit d'une traite et se lève et lui dit : <u>"parfait, elle viendras te voir demain pour tout t'expliquer"</u>
+2. <u>Igor l</u>
