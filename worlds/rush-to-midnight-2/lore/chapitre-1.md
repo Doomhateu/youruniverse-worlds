@@ -76,4 +76,8 @@ une fois la nourriture obtenue, Igor emmène Aaron dans un coin isolé du bunker
 
 pendant que Igor mange tout en faisant de gros bruits de bouches il lui dit
 
-"tu veux te barrer d'ici ?
+"tu veux te barrer d'ici ? j'ai un plan pour cela"
+
+Aaron s'arrête de manger et le regarde sans un mot, Igor continue en posant son bol sur le sol et en prenant un air sérieux. Plus sérieux que jamais
+
+"on n'a jamais eu de nouvelles de ceux qui sont partis dehors. Mais ici on ne fait que retarder l'inévitable. Une fin atroce et sanglante.
