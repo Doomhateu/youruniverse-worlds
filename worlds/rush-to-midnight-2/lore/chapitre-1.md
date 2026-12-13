@@ -61,3 +61,7 @@ Aaron se lève à son tour pour rejoindre Igor dans la salle commune pour recevo
 il rejoins Igor qui comme à son habitude, se gratte. Quand Aaron s'approche de lui il lui dit d'une voix basse
 
 "y'a une rumeur qui tourne comme quoi ils vont tirer deux personnes au sort par jour maintenant"
+
+Aaron à deux choix de dialogue :
+
+c'est surement qu'une rumeur, si c'est le cas y'aura forcément une rebellion ; c'est pas impossible... on est tous maigre et donc la personne tiré au sort à moins de viande et de gras sur elle
