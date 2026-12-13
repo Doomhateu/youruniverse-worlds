@@ -55,3 +55,9 @@ après cette réponse la mère de l'enfant viens le chercher
 "t'étais ou ?! je me faisais du soucis ! c'est bientôt l'heure de manger viens faire la queue avec moi"
 
 la mère l'attrape par le poignet et l'emmène avec elle, l'enfant fait coucou de la main pendant qu'elle l'emmène
+
+Aaron se lève à son tour pour rejoindre Igor dans la salle commune pour recevoir son bol de nourriture
+
+il rejoins Igor qui comme à son habitude, se gratte. Quand Aaron s'approche de lui il lui dit d'une voix basse
+
+"y'a une rumeur qui tourne comme quoi ils vont tirer deux personnes au sort par jour maintenant"
