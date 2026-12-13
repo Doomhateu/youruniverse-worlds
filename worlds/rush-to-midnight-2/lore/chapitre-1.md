@@ -26,4 +26,6 @@ au milieu de la foule, la femme se met à crier et à pleurer, les gardes s'appr
 
 ils attrapent la femme qui se débat en pleurant et en suppliant les gardes, ils l'emmènent derrière une grande porte blindé, une fois la porte fermée on ne l'entend plus. Tout le monde sait ce qui se passe derrière ces portes mais personne n'en parle, alors que la foule se dispersent, Aaron se met a retourner à son dortoir et regarde du coin de l'oeil la famille de Lyra entrain de pleurer tandis que son mari tiens son oeil ensanglanté.
 
-Aaron se rend dans son dortoir, sur le chemin il croise deux technicien qui répare le système de ventilation. Une fois qu'il arrive dans son dortoir composé d'une vingtaine de lit superposé.
+Aaron se rend dans son dortoir, sur le chemin il croise deux technicien qui répare le système de ventilation. Une fois qu'il arrive dans son dortoir composé d'une vingtaine de lit superposé. il aura le choix entre s'assoir dans son lit ou regarder les gens qui dorment même si c'est la journée. Si il regarde les gens dormir il se dira à lui meme
+
+"
