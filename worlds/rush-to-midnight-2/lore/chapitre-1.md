@@ -47,3 +47,11 @@ l'enfant souris de manière innocente à Aaron ;
 "Quand je serais plus grand j'irais dehors moi aussi, les gens ici sont nuls. T'aimerais retourner dehors toi aussi?"
 
 Aaron à deux choix de réponses :
+
+Je sais pas ; évidement ; pas tellement
+
+après cette réponse la mère de l'enfant viens le chercher
+
+"t'étais ou ?! je me faisais du soucis ! c'est bientôt l'heure de manger viens faire la queue avec moi"
+
+la mère l'attrape par le poignet et l'emmène avec elle, l'enfant fait coucou de la main pendant qu'elle l'emmène
