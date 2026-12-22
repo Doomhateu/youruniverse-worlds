@@ -2,26 +2,23 @@
 title: Aaron
 aliases:
   - l'homme à la montre
-image: media/aaron-mxkno3ei.png
+image: media/aaron.webp
 relations:
   - target: Gousset de l'apocalypse
     label: Objet
     type: reference
-Age: 17 ans
-date de naissance: 08/08/20 après l'apocalypse
-emplacement d'habitation: locations/tormak
 ---
 
 # Aaron
+
+**Date de naissance :** -17-08-08
 
 **Objet :** [[Gousset de l'apocalypse]]
 
 ## Biographie
 
-<span data-size="16px">Née dans le </span>[[bunker municipale de la ville de Tormak]]
-
-<span data-size="16px">20 ans après l'apocalypse, sa mère meurt en accouchant probablement du a de la mal nutrition ha</span>
+Née dans la grande ville de [[Tormak]], il grandit avec sa mère suite au décès de son père dans la [[Grande Guerre]]. Alors qu'il était en cours, [[Le Fimbulvetr]], une catastrophe ou toutes les armes nucléaire de tout les pays ont été déclenché. Il s'enfuit alors dans le bunker publique de sa ville avec d'autres habitants.
 
 ## personnalité
 
-<span data-size="16px">de nature introverti et calme, il a toujours su faire preuve de sang froid face à des situations extrême malgré une faible estime de lui même, il sait faire preuve de grand compassion.</span>
+de nature introverti et calme, il a toujours su faire preuve de sang froid face à des situations extrême malgré une faible estime de lui même, il sait faire preuve de grand compassion.
