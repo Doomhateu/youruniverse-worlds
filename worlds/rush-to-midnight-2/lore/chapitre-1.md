@@ -84,7 +84,8 @@ Aaron s'arrête de manger et le regarde sans un mot, Igor continue en posant son
 
 Aaron à deux choix de réponses :
 
-tu as raison, sa sert à rien de rester ici ; Et si c'etait toujours pas vivable dehors ?
+- tu as raison, sa sert à rien de rester ici ;
+- Et si c'etait toujours pas vivable dehors ?
 
 1. Igor reprend son bol et le finit d'une traite et se lève et lui dit : <u>"parfait, elle viendras te voir demain pour tout t'expliquer"</u>
 2. Igor hausse les épaules : <u>"et bien on mourras, c'est la fin qui nous attends dans tout les cas, nous pouvons juste choisir la moins horrible"</u> il reprend son bol et le fini d'une traite et se lève et lui dit : "<u>elle viendras te voir demain pour t'expliquer comment on va procéder, c'est toi qui décidera de suivre ou non"</u>
