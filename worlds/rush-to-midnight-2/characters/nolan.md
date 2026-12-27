@@ -6,4 +6,4 @@ Gentil et sensible. il a 15 ans et vie avec sa mère. lorsque sa mère se fait t
 
 Il développe des sentiments pour Thalia au fur et à mesure de l'histoire.
 
-lors d'une fuite, poursuivi par des nomades il se perd dans une tempête de neige et fini capturé et tué par les nomades de manière horrible
+lors d'une fuite, poursuivi par des nomades il se perd dans une tempête de neige et fini capturé et tué par les nomades de manière horrible (accroché à un crochet qui perce sa gorge)
