@@ -4,17 +4,17 @@ title: Chapitre 1
 
 # Chapitre 1
 
-Après une introduction sur l'histoire de la grande guerre et du Fimbulvetr par Igor, le jeu s'ouvre sur Aaron et Igor assis l'un à coté de l'autre dans un couloir du bunker. alors que les gardes continuent de patrouiller dans le bunker, Igor lui dit que il y a certains détails dont il aimerait lui faire part plus tard. et il se lève pour aller au toilettes et regarde Aaron
+Après une [[Introduction]]  sur l'histoire de la grande guerre et du Fimbulvetr par [[Igor Kaelen ( doublée par yanis )|Igor]] , le jeu s'ouvre sur [[Aaron]]  et [[Igor Kaelen ( doublée par yanis )|Igor]]  assis l'un à coté de l'autre dans un couloir du [[bunker municipale de la ville de Tormak|bunker]] . alors que les gardes continuent de patrouiller dans le [[bunker municipale de la ville de Tormak|bunker]] , [[Igor Kaelen ( doublée par yanis )|Igor]]  lui dit que il y a certains détails dont il aimerait lui faire part plus tard. et il se lève pour aller au toilettes et regarde [[Aaron]]
 
 "J'ai envie de chier, on se rejoint tout à l'heure dans la queue pour la bouffe"
 
 il part en se grattant les fesses
 
-on contrôle ensuite Aaron qui explore le bunker et inspecte ce qu'il y a aux alentours, lorsque il inspecte la grosse porte d'entrée du bunker il se dit à lui même
+on contrôle ensuite [[Aaron]]  qui explore le bunker et inspecte ce qu'il y a aux alentours, lorsque il inspecte la grosse porte d'entrée du [[bunker municipale de la ville de Tormak|bunker]]  il se dit à lui même
 
 "j'aimerais voir à quoi le monde ressemble, est il aussi beau que les gens le disent ?... Sa doit surement être qu'un tas de ruine désormais"
 
-une fois que cette porte a été inspectée la sonnette qui annonce le tirage au sort sonne, Aaron à la chair de poule à chaque fois qu'il l'entend. Car depuis quelques semaines, même les personnes en dessous de 18 ans sont compris dans ce tirage au sort, cela pourrait à tout moment être Aaron.
+une fois que cette porte a été inspectée la sonnette qui annonce le tirage au sort sonne, [[Aaron]]  à la chair de poule à chaque fois qu'il l'entend. Car depuis quelques semaines, même les personnes en dessous de 18 ans sont compris dans ce tirage au sort, cela pourrait à tout moment être [[Aaron]] .
 
 Il se rend alors dans la salle commune et essaye de trouver une place parmi la foule pour voir le tirage au sort. comme d'habitude il y a une table avec un bocal rempli de millier de petit papiers plié. Une femme fait le tirage au sort. elle est entourée de gardes pour dissuader de la moindre résistance. Alors la femme pioche le papier et lit à voix haute alors que tout le monde retiens son souffle
 
