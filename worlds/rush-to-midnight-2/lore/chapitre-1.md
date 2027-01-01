@@ -24,25 +24,25 @@ dans la tete de Aaron : "personne ne pousse de soupir de soulagement, personne n
 
 au milieu de la foule, la femme se met à crier et à pleurer, les gardes s'approchent pour la prendre mais comme d'habitude il y a de la resitance de la part de ses proches qui essayent tant bien que mal de repousser les gardes, son mari se prend un coup de crosse dans l'oeil apres avoir supplier les gardes.
 
-ils attrapent la femme qui se débat en pleurant et en suppliant les gardes, ils l'emmènent derrière une grande porte blindé, une fois la porte fermée on ne l'entend plus. Tout le monde sait ce qui se passe derrière ces portes mais personne n'en parle, alors que la foule se dispersent, Aaron se met a retourner à son dortoir et regarde du coin de l'oeil la famille de Lyra entrain de pleurer tandis que son mari tiens son oeil ensanglanté et que son fils est accroupi au sol avec ses mains sur sa tête. Ce garçon c'est [[Nolan]]
+ils attrapent la femme qui se débat en pleurant et en suppliant les gardes, ils l'emmènent derrière une grande porte blindé, une fois la porte fermée on ne l'entend plus. Tout le monde sait ce qui se passe derrière ces portes mais personne n'en parle, alors que la foule se dispersent, [[Aaron]]  se met a retourner à son dortoir et regarde du coin de l'oeil la famille de Lyra entrain de pleurer tandis que son mari tiens son oeil ensanglanté et que son fils est accroupi au sol avec ses mains sur sa tête. Ce garçon c'est [[Nolan]]
 
-Aaron se rend dans son dortoir, sur le chemin il croise deux technicien qui répare le système de ventilation. Une fois qu'il arrive dans son dortoir composé d'une vingtaine de lit superposé. il aura le choix entre s'assoir dans son lit ou regarder les gens qui dorment même si c'est la journée. Si il regarde les gens dormir il se dira à lui meme
+[[Aaron]]  se rend dans son dortoir, sur le chemin il croise deux technicien qui répare le système de ventilation. Une fois qu'il arrive dans son dortoir composé d'une vingtaine de lit superposé. il aura le choix entre s'assoir dans son lit ou regarder les gens qui dorment même si c'est la journée. Si il regarde les gens dormir il se dira à lui meme
 
 "de plus en plus de personnes dorment absolument tout le temps et sortent de leurs lit uniquement quand c'est nécessaires... Ils essayent de fuir la réalité. Je les comprends"
 
-si il s'assoit dans son lit, un petit garçon s'approche de lui et lui demande si il veut bien faire _n combat d'épée avec lui en lui tendant une vieille épée en plastique. Aaron à le choix d'accepter ou de refuser. Si il refuse l'enfant part d'un air triste et Aaron s'endort jusqu'à la prochaine scène.
+si il s'assoit dans son lit, un petit garçon s'approche de lui et lui demande si il veut bien faire _n combat d'épée avec lui en lui tendant une vieille épée en plastique. Aaron à le choix d'accepter ou de refuser. Si il refuse l'enfant part d'un air triste et [[Aaron]]  s'endort jusqu'à la prochaine scène.
 
 Si il accepte, ils font un combat d'épée et Aaron peut choisir de laisser l'enfant gagner ou de le battre en lui tapant la tête. dans les deux cas l'enfant est content et s'en suit une conversation.
 
-Aaron et l'enfant s'assoit sur le lit d'Aaron et l'enfant lui demande :
+Aaron et l'enfant s'assoit sur le lit [[Aaron|d'Aaron]]  et l'enfant lui demande :
 
 "Tu pense que c'est comment dehors ? Maman m'a dis que ils y ont envoyé quelqu'un avant ma naissance mais que il est jamais revenu"
 
-Aaron hoche la tête
+[[Aaron]]  hoche la tête
 
 "tout ce que je sais c'est que la terre n'est toujours pas vivable, en revanche ils veulent pas nous donner plus d'informations"
 
-l'enfant souris de manière innocente à Aaron ;
+l'enfant souris de manière innocente à [[Aaron]]  ;
 
 "Quand je serais plus grand j'irais dehors moi aussi, les gens ici sont nuls. T'aimerais retourner dehors toi aussi?"
 
@@ -56,17 +56,17 @@ après cette réponse la mère de l'enfant viens le chercher
 
 la mère l'attrape par le poignet et l'emmène avec elle, l'enfant fait coucou de la main pendant qu'elle l'emmène
 
-Aaron se lève à son tour pour rejoindre Igor dans la salle commune pour recevoir son bol de nourriture
+[[Aaron]]  se lève à son tour pour rejoindre Igor dans la salle commune pour recevoir son bol de nourriture
 
-il rejoins Igor qui comme à son habitude, se gratte. Quand Aaron s'approche de lui il lui dit d'une voix basse
+il rejoins [[Igor Kaelen ( doublée par yanis )|Igor]]  qui comme à son habitude, se gratte. Quand [[Aaron]]  s'approche de lui il lui dit d'une voix basse
 
 "y'a une rumeur qui tourne comme quoi ils vont tirer deux personnes au sort par jour maintenant"
 
-Aaron à deux choix de dialogue :
+[[Aaron]]  à deux choix de dialogue :
 
 c'est surement qu'une rumeur, si c'est le cas y'aura forcément une rebellion ; c'est pas impossible... on est tous maigre et donc la personne tiré au sort à moins de viande et de gras sur elle.
 
-Igor et Aaron commencent à faire la queue, et Igor lui dit en se raclant la gorge
+[[Igor Kaelen ( doublée par yanis )|Igor]]  et [[Aaron]]  commencent à faire la queue, et [[Igor Kaelen ( doublée par yanis )|Igor]]  lui dit en se raclant la gorge
 
 "jprefere crever dehors que de me faire bouffer jte le dit gamin"
 
@@ -78,9 +78,9 @@ pendant que Igor mange tout en faisant de gros bruits de bouches il lui dit
 
 "tu veux te barrer d'ici ? j'ai un plan pour cela"
 
-Aaron s'arrête de manger et le regarde sans un mot, Igor continue en posant son bol sur le sol et en prenant un air sérieux. Plus sérieux que jamais
+[[Aaron]]  s'arrête de manger et le regarde sans un mot, [[Igor Kaelen ( doublée par yanis )|Igor]]  continue en posant son bol sur le sol et en prenant un air sérieux. Plus sérieux que jamais
 
-"on n'a jamais eu de nouvelles de ceux qui sont partis dehors. Mais ici on ne fait que retarder l'inévitable. Une fin atroce et sanglante. J'ai une vieille amie qui travaille dans le centre de contrôle, l'endroit ou ils repères toutes les failles système du bunker. Mais elle à aussi accès à l'ouverture des portes. Elle est d'accord pour nous aider mais uniquement si on accepte de revenir la chercher plus tard. Alors qu'est-ce que t'en pense ?"
+"on n'a jamais eu de nouvelles de ceux qui sont partis dehors. Mais ici on ne fait que retarder l'inévitable. Une fin atroce et sanglante. J'ai une vieille amie qui travaille dans le centre de contrôle, l'endroit ou ils repères toutes les failles système du [[bunker municipale de la ville de Tormak|bunker]] . Mais elle à aussi accès à l'ouverture des portes. Elle est d'accord pour nous aider mais uniquement si on accepte de revenir la chercher plus tard. Alors qu'est-ce que t'en pense ?"
 
 Aaron à deux choix de réponses :
 
